@@ -1,5 +1,5 @@
 {
- "version": 418,
+ "version": 419,
  "updated_at": "2026-09-22T06:42:26Z",
  "mods": [
   {
@@ -140150,7 +140150,7 @@
    "last_verified_patch": "v100.02 (x64 port; community-confirmed through TMM; launcher install/remove smoke passed)",
    "icon_url": "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/litterboxchan.rainbow-syringe-works-on-only/thumb.webp",
    "blur_data": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoJABAAA4BaJZACdADyAZkuAAD+8EdySwRSU25DpBTFDL2r0glEgTlleisD1OBz2SAAAA==",
-   "download_count": 75,
+   "download_count": 76,
    "replaces_data": {
     "summary": "Turns the green/blue needle accessory rainbow.",
     "objects": [
@@ -395305,7 +395305,7 @@
     "katmods.reaper-to-normal",
     "unknown.ninja-sit-gftime"
    ],
-   "download_count": 15,
+   "download_count": 16,
    "shares_payload_with": [
     "alqmia.swim-forward"
    ],
