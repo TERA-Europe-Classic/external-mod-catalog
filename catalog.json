@@ -1,5 +1,5 @@
 {
- "version": 419,
+ "version": 420,
  "updated_at": "2026-09-22T06:42:26Z",
  "mods": [
   {
@@ -2665,7 +2665,7 @@
    "last_verified_patch": "v100.02 (x32->x64 reconvert, pixel-verified; dropin; in-game render pending)",
    "icon_url": "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/a.lyssu-mod-requested-by-iwakiii-this-mod/thumb.webp",
    "blur_data": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQAgCdASoKABAAA4BaJQBOgMYYtPaMmnLIAP12N12SIqMjuAyXtvfDz1dgxF9FSuu6e0Q38Ys4M6/l8Zcbljaw76//0ML2aOkvpNqc44vYmNCIBVVKIY6JUIKHPA04e3OMjDN5GwAAAA==",
-   "download_count": 26,
+   "download_count": 27,
    "replaces_data": {
     "summary": "Turns the Triple-T uniform red and black.",
     "targets": [
@@ -3599,7 +3599,7 @@
    "last_verified_patch": "v100.02 (x32->x64 reconvert, converter pixel-verified; dropin; in-game render pending)",
    "icon_url": "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/aioshe.simple-healthmanacenter-piece-recolor/thumb.webp",
    "blur_data": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAIAA4BaJZgCdAEKlsgj2AD+pnpRG62mCU6b9fBC6pYY3WWXerDyqAAAAA==",
-   "download_count": 15,
+   "download_count": 16,
    "replaces_data": {
     "summary": "Recolors the HP, MP and center HUD pieces.",
     "loose": [
@@ -4536,7 +4536,7 @@
    "last_verified_patch": "v100.02 (x32->x64 reconvert, pixel-verified; dropin; in-game render pending)",
    "icon_url": "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/aioshe.white-castanica-demons-re-color-for-all/thumb.webp",
    "blur_data": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACQAQCdASoQAAoAA4BaJaAAAprZwGAA/oLbK3Utn8TXoKvAPuAtFRlf/PDLaLPm5JxNd7exbLLHkS5fa/WcOf7YryPiHyQXVgthSUgqYryc0HiE4SdsgtoAAAA=",
-   "download_count": 21,
+   "download_count": 22,
    "replaces_data": {
     "summary": "Recolors the Castanica Demon costume white for all races.",
     "targets": [
@@ -5518,7 +5518,7 @@
     }
    ],
    "size_bytes": 452830,
-   "download_count": 298,
+   "download_count": 299,
    "last_verified": "2026-07-31"
   },
   {
@@ -5604,7 +5604,7 @@
     "mod_version": "2026-r1-composite",
     "note": "Confirmed in game after the missing release files were restored."
    },
-   "download_count": 351
+   "download_count": 352
   },
   {
    "id": "aunu.block-cat-peach",
@@ -5943,7 +5943,7 @@
      "the HP bar in the character window"
     ]
    },
-   "download_count": 16,
+   "download_count": 17,
    "parts": [
     {
      "deploy_strategy": "composite_redirect",
@@ -6012,7 +6012,7 @@
     "pantypon.pink-hearts-crosshair",
     "pantypon.static-heart-crosshair"
    ],
-   "download_count": 16,
+   "download_count": 17,
    "deploy_strategy": "composite_redirect",
    "replaces_data": {
     "summary": "Replaces the combat crosshair.",
@@ -6295,7 +6295,7 @@
      "the HP bar in the character window"
     ]
    },
-   "download_count": 14,
+   "download_count": 15,
    "parts": [
     {
      "deploy_strategy": "composite_redirect",
@@ -6379,7 +6379,7 @@
    "featured_image": "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/classicplus.tcc/cover.webp",
    "tagline": "Custom cooldowns, boss gauges and party UI.",
    "last_verified_patch": "patch 115",
-   "download_count": 3391,
+   "download_count": 3392,
    "icon_url": "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/classicplus.tcc/thumb.webp",
    "blur_data": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACwAwCdASoQABQAPu1iqU2ppaOiMAgBMB2JbACdFQAAcbUZyEsrAAD+7nxlqEmt/p8z55sjET45d9xTqeCGTXXYKm32mr3hRplrVC1OB40wORatI5c8ICyhl5YMa0cAAAA=",
    "screenshots": [
@@ -6795,7 +6795,7 @@
    "last_verified_patch": "v100.02 (x32->x64 reconvert, pixel-verified; dropin; in-game render pending)",
    "icon_url": "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/cute.swimsuit/thumb.webp",
    "blur_data": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQABAAA4BaJbACdADh268VrQAA/q2Yr8hVMxTZcjLUfXipiPP1KxifXGeIOcM8eGSL8d80h7NECQ4uz92ux0t/UkLZbqgcPAG7rP0a3QnT0P/9IAA=",
-   "download_count": 28,
+   "download_count": 29,
    "replaces_data": {
     "summary": "Ships a full replacement of this package, so any of these can be affected, dyeable versions included.",
     "targets": [
@@ -17981,7 +17981,7 @@
    "last_verified_patch": "v100.02 (x32->x64 reconvert, pixel-verified; dropin; in-game render pending)",
    "icon_url": "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/dyeable.jeans-and-jacket-shorts-mod/thumb.webp",
    "blur_data": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAYAA4BaJZACdEf/gTJtKm7AAP6T1zwPyjV2gCifo+iwDbTMBLQgQt7fkjqcVW23OrLnTJ8SzAySQ5jkmkrZK13mXk8B5AAAAA==",
-   "download_count": 20,
+   "download_count": 21,
    "replaces_data": {
     "summary": "Turns the Jeans & Jacket shorts white or black instead of denim.",
     "targets": [
@@ -23391,7 +23391,7 @@
     "S1UI_TestQuickSlot.gpk"
    ],
    "broken": "Expected not to work. The loose-S1UI route was tested once in game on 2026-07-25 and did not change what the client renders; this mod uses that route, so it is expected to be a no-op. It has NOT been tested individually. (v100 sources these images from the composite container). A rebuild that redirects the individual texture objects is queued — the same fix that made the block popup work.",
-   "download_count": 36,
+   "download_count": 37,
    "replaces_data": {
     "summary": "Replaces the main skill/quickslot bar.",
     "loose": [
@@ -23813,7 +23813,7 @@
     "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/foglio1024.toolbox-gagebar-topscreen/thumb.webp"
    ],
    "broken": "SUPERVISED FIRST TEST -- the first movie-route mod offered. The author's compiled window layout now sits in the composite object the client resolves, and the rebuilt slice matches vanilla's export table exactly. A composite redirect of a Flash movie crashed the client once before, so if the game fails to launch, uninstall in the launcher (that restores everything) and report. A working window unlocks the other 17 built the same way.",
-   "download_count": 22,
+   "download_count": 23,
    "replaces_data": {
     "summary": "Replaces the gauge bar (class resource).",
     "loose": [
@@ -388506,7 +388506,7 @@
     ]
    },
    "replaces": "The Elite Steward companion body.",
-   "download_count": 17
+   "download_count": 18
   },
   {
    "id": "anastasik.academy-newcomer-gradient",
@@ -397510,7 +397510,7 @@
     "teralove.targetinfo"
    ],
    "broken": "Pulled after in-game testing on 2026-07-31: the loose whole-package route this build ships on does not change what the client renders (target window, angel wings and GFTime all tested no-op), and a tester hit a character-creation crash with these classes installed. Uninstall restores the vanilla files byte-perfect from the launcher backup. The content is fine -- the deploy route is wrong. Rebuild queued on the composite/pixel-swap routes.",
-   "download_count": 16
+   "download_count": 17
   },
   {
    "id": "diagnostic.animation-canary",
