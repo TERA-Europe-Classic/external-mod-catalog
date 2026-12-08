@@ -1,5 +1,5 @@
 {
- "version": 420,
+ "version": 421,
  "updated_at": "2026-09-22T06:42:26Z",
  "mods": [
   {
@@ -398074,7 +398074,7 @@
      "Brawler Gauntlet hit cues (mud, normal, stone, metal, wood)"
     ]
    },
-   "download_count": 6
+   "download_count": 7
   }
  ]
 }
