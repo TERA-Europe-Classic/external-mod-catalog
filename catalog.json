@@ -1,5 +1,5 @@
 {
- "version": 424,
+ "version": 425,
  "updated_at": "2026-09-22T06:42:26Z",
  "mods": [
   {
@@ -9382,7 +9382,7 @@
      "the quest tracker progress bar"
     ]
    },
-   "download_count": 21,
+   "download_count": 22,
    "alternatives": [
     "deathdefying.ui-remover-tera-rewards"
    ]
@@ -22930,7 +22930,7 @@
     "foglio1024.modern-ui-guild-window",
     "taorelia.restyle-guild"
    ],
-   "download_count": 38,
+   "download_count": 39,
    "replaces_data": {
     "summary": "Replaces the guild window.",
     "loose": [
@@ -23109,7 +23109,7 @@
    "conflicts_with": [
     "foglio1024.modern-ui-minimap"
    ],
-   "download_count": 75,
+   "download_count": 77,
    "replaces_data": {
     "summary": "Replaces the minimap.",
     "loose": [
@@ -23391,7 +23391,7 @@
     "S1UI_TestQuickSlot.gpk"
    ],
    "broken": "Expected not to work. The loose-S1UI route was tested once in game on 2026-07-25 and did not change what the client renders; this mod uses that route, so it is expected to be a no-op. It has NOT been tested individually. (v100 sources these images from the composite container). A rebuild that redirects the individual texture objects is queued — the same fix that made the block popup work.",
-   "download_count": 37,
+   "download_count": 38,
    "replaces_data": {
     "summary": "Replaces the main skill/quickslot bar.",
     "loose": [
@@ -23435,7 +23435,7 @@
     "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/foglio1024.restyle-servant-storage/thumb.webp"
    ],
    "icon_url": "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/foglio1024.restyle-servant-storage/icon.webp",
-   "download_count": 22
+   "download_count": 23
   },
   {
    "id": "foglio1024.restyle-skill-window",
@@ -23595,7 +23595,7 @@
    "conflicts_with": [
     "foglio1024.modern-ui-system-option"
    ],
-   "download_count": 27,
+   "download_count": 28,
    "replaces_data": {
     "summary": "Replaces the system options window.",
     "loose": [
@@ -23653,7 +23653,7 @@
    "conflicts_with": [
     "foglio1024.modern-ui-trade-popup"
    ],
-   "download_count": 25,
+   "download_count": 26,
    "replaces_data": {
     "summary": "Replaces the player trade window.",
     "loose": [
@@ -23868,7 +23868,7 @@
     "pantypon.pink-boss-hp-bar",
     "saltymonkey.gageboss-extended"
    ],
-   "download_count": 31,
+   "download_count": 32,
    "replaces_data": {
     "summary": "Replaces the boss HP gauge (top of screen in boss fights).",
     "loose": [
@@ -24184,7 +24184,7 @@
     "S1UI_PartyWindow.gpk"
    ],
    "broken": "The author's real art IS available and the payload does not carry it -- located 2026-08-01 at github.com/foglio1024/tera-restyle, which holds 455 .dds files plus the GIMP sources, organised by window and transparency variant (177 of them are the modified '_2' versions; a spot check put CommunityWindow_I112_2 at 70.7% different from the vanilla extract beside it). What blocks the rebuild is not the art but the naming: those files are named for x32 object ids, and this client compiles the same windows differently -- of the six textures in CommunityWindow/p0, only CommunityWindow_I50 and stateIcon1 exist here by name. So the art cannot be placed by object name and needs the pixel-swap route into the compiled Flash movie, which is what the guild-window test gates. Re-harvesting alone will not fix these.",
-   "download_count": 29,
+   "download_count": 30,
    "conflicts_with": [
     "pantypon.ui-party-window-no-background-20"
    ],
@@ -184212,7 +184212,7 @@
     "foglio1024.s1ui-chat2-p75",
     "pantypon.pink-chat-window"
    ],
-   "download_count": 20,
+   "download_count": 21,
    "replaces_data": {
     "summary": "Replaces the chat window.",
     "loose": [
@@ -284273,7 +284273,7 @@
    "screenshots": [
     "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/pantypon.flying-pink-cushion-mount/thumb.webp"
    ],
-   "download_count": 26,
+   "download_count": 27,
    "deploy_strategy": "tmm",
    "replaces_data": {
     "summary": "Replaces the flying carpet mount model.",
@@ -287589,7 +287589,7 @@
    "screenshots": [
     "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/pantypon.mystic-ninja-oni-removal/thumb.webp"
    ],
-   "download_count": 30,
+   "download_count": 31,
    "deploy_strategy": "tmm",
    "replaces_data": {
     "summary": "Removes the oni heads from the Ninja Three-Oni Scepter (#180799-180801).",
@@ -293391,7 +293391,7 @@
    "screenshots": [
     "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/pantypon.simplified-pastel-ui/src0.webp"
    ],
-   "download_count": 22,
+   "download_count": 23,
    "replaces_data": {
     "summary": "Pastel-color character window simplification.",
     "loose": [
@@ -300789,7 +300789,7 @@
    "conflicts_with": [
     "pantypon.pink-party-member-hp-bar"
    ],
-   "download_count": 56,
+   "download_count": 57,
    "replaces_data": {
     "summary": "Replaces the monster HP gauge above enemies.",
     "loose": [
@@ -323120,7 +323120,7 @@
    "gpk_files": [
     "TaylorswiftmoddingBunnyChuMount.gpk"
    ],
-   "download_count": 17,
+   "download_count": 18,
    "deploy_strategy": "tmm",
    "replaces_data": {
     "summary": "Replaces the gold 'Bunny in the Moon' mount model.",
