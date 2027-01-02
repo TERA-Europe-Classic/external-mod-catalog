@@ -1,5 +1,5 @@
 {
- "version": 425,
+ "version": 426,
  "updated_at": "2026-09-22T06:42:26Z",
  "mods": [
   {
@@ -9424,7 +9424,7 @@
      "the quest tracker progress bar"
     ]
    },
-   "download_count": 22,
+   "download_count": 23,
    "alternatives": [
     "deathdefying.ui-remover-quest-tracker"
    ]
@@ -22869,7 +22869,7 @@
    "conflicts_with": [
     "foglio1024.modern-ui-equipment-upgrade"
    ],
-   "download_count": 37,
+   "download_count": 38,
    "replaces_data": {
     "summary": "Replaces the enchanting window.",
     "loose": [
@@ -22990,7 +22990,7 @@
     "foglio1024.modern-ui-interaction-popup",
     "taorelia.restyle-interaction-popup"
    ],
-   "download_count": 30,
+   "download_count": 31,
    "replaces_data": {
     "summary": "Replaces the NPC interaction popup.",
     "loose": [
@@ -23218,7 +23218,7 @@
    "conflicts_with": [
     "foglio1024.modern-ui-parcel-post-log"
    ],
-   "download_count": 28,
+   "download_count": 29,
    "replaces_data": {
     "summary": "Replaces the parcel post log.",
     "loose": [
@@ -23336,7 +23336,7 @@
    "conflicts_with": [
     "foglio1024.modern-ui-production-list"
    ],
-   "download_count": 26,
+   "download_count": 27,
    "replaces_data": {
     "summary": "Replaces the crafting list window.",
     "loose": [
@@ -23537,7 +23537,7 @@
    "conflicts_with": [
     "foglio1024.modern-ui-store-window"
    ],
-   "download_count": 27,
+   "download_count": 28,
    "replaces_data": {
     "summary": "Replaces the vendor store window.",
     "loose": [
@@ -23970,7 +23970,7 @@
      "the character window"
     ]
    },
-   "download_count": 20,
+   "download_count": 21,
    "alternatives": [
     "pantypon.pink-heart-hp-mp",
     "pantypon.simplicity-2-pastel",
@@ -24023,7 +24023,7 @@
     "S1UI_ProgressBar.gpk"
    ],
    "broken": "Expected not to work. The loose-S1UI route was tested once in game on 2026-07-25 and did not change what the client renders; this mod uses that route, so it is expected to be a no-op. It has NOT been tested individually. (v100 sources these images from the composite container). A rebuild that redirects the individual texture objects is queued — the same fix that made the block popup work.",
-   "download_count": 47,
+   "download_count": 48,
    "replaces_data": {
     "summary": "Replaces the progress/flight gauge bar.",
     "loose": [
@@ -24080,7 +24080,7 @@
     "S1UI_PartyBoard.gpk"
    ],
    "broken": "The author's real art IS available and the payload does not carry it -- located 2026-08-01 at github.com/foglio1024/tera-restyle, which holds 455 .dds files plus the GIMP sources, organised by window and transparency variant (177 of them are the modified '_2' versions; a spot check put CommunityWindow_I112_2 at 70.7% different from the vanilla extract beside it). What blocks the rebuild is not the art but the naming: those files are named for x32 object ids, and this client compiles the same windows differently -- of the six textures in CommunityWindow/p0, only CommunityWindow_I50 and stateIcon1 exist here by name. So the art cannot be placed by object name and needs the pixel-swap route into the compiled Flash movie, which is what the guild-window test gates. Re-harvesting alone will not fix these.",
-   "download_count": 29,
+   "download_count": 30,
    "replaces_data": {
     "summary": "Replaces the LFG board.",
     "loose": [
@@ -24245,7 +24245,7 @@
    "conflicts_with": [
     "teralove.partywindowraidinfo"
    ],
-   "download_count": 31,
+   "download_count": 32,
    "replaces_data": {
     "summary": "Replaces the raid party frames.",
     "loose": [
@@ -24304,7 +24304,7 @@
     "cosy.targetinfo-50-transparent",
     "teralove.targetinfo"
    ],
-   "download_count": 24,
+   "download_count": 25,
    "replaces_data": {
     "summary": "Replaces the target info plate.",
     "loose": [
@@ -165494,7 +165494,7 @@
    "conflicts_with": [
     "saltymonkey.message-centered"
    ],
-   "download_count": 66,
+   "download_count": 67,
    "replaces_data": {
     "summary": "Replaces on-screen system/notification messages (center-screen text).",
     "loose": [
@@ -266533,7 +266533,7 @@
    "screenshots": [
     "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/pantypon.fairy-stump-mount/thumb.webp"
    ],
-   "download_count": 28,
+   "download_count": 29,
    "deploy_strategy": "tmm",
    "replaces_data": {
     "summary": "Replaces the beetle mount model variant C.",
@@ -287119,7 +287119,7 @@
    "screenshots": [
     "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/pantypon.multiclass-just-plasma/thumb.webp"
    ],
-   "download_count": 42,
+   "download_count": 43,
    "deploy_strategy": "tmm",
    "replaces_data": {
     "summary": "Replaces the Plasma weapon-skin family textures (Plasma Smart Box skins #184121 and up) with a plain glow.",
@@ -288041,7 +288041,7 @@
    "replaces": "Strawberry-nuthatch scepter for Mystic (Axe09); Strawberry-nuthatch scepter for Mystic (Bow09); Strawberry-nuthatch scepter for Mystic (Circle09); Strawberry-nuthatch scepter for Mystic (Rod09); Strawberry-nuthatch scepter for Mystic (Staff09)",
    "tagline": "A strawberry nuthatch scepter for Mystic.",
    "icon_url": "https://cdn.jsdelivr.net/gh/TERA-Europe-Classic/external-mod-catalog@main/media/pantypon.mystic-strawberry-nuthatch/thumb.webp",
-   "download_count": 21,
+   "download_count": 22,
    "deploy_strategy": "tmm",
    "replaces_data": {
     "summary": "Replaces the Mystic scepter in the PC Weapons Event09 event weapon-skin family.",
@@ -321465,7 +321465,7 @@
    ],
    "screenshots": [],
    "broken": "Expected not to work. The loose-S1UI route was tested once in game on 2026-07-25 and did not change what the client renders; this mod uses that route, so it is expected to be a no-op. It has NOT been tested individually. (v100 sources these images from the composite container). A rebuild that redirects the individual texture objects is queued — the same fix that made the block popup work.",
-   "download_count": 21,
+   "download_count": 22,
    "replaces_data": {
     "summary": "Replaces the game mode select screen.",
     "loose": [
@@ -324032,7 +324032,7 @@
    "gpk_files": [
     "TaylorswiftmoddingCandiedDragon.gpk"
    ],
-   "download_count": 44,
+   "download_count": 45,
    "deploy_strategy": "tmm",
    "replaces_data": {
     "summary": "Replaces the golden dragon flying mount model (from the Sunny Gold Dragon Box #138071).",
